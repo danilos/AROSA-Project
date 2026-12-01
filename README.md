@@ -25,9 +25,11 @@ After GitHub Pages is enabled, see the project site for:
 
 ## Mission
 
-AROSA’s mission is to bring the Amiga platform into the 21st century by establishing a modern, extensible, interoperable and future-resilient application and services architecture.
+AROSA's mission is to bring 21st-century computing capabilities to the Amiga-inspired ecosystem through a modern, extensible, interoperable and future-resilient application and services architecture.
 
-AROSA builds upon the Amiga heritage while enabling modern applications, professional productivity and future technological developments. Its purpose is not to recreate the past, but to enable the future of the Amiga platform.
+Developed independently for AROS, AROSA builds upon the rich heritage of Amiga computing while establishing the architectural foundations necessary for modern applications, professional productivity and future technological developments.
+
+Its purpose is not to recreate the past, but to help enable the future of Amiga-inspired computing.
 
 Strategic porting focuses on modern applications and reusable libraries that introduce new capabilities. Porting existing Amiga and AROS legacy applications is left to the community; AROSA aims to provide shared services and SDK contracts that community developers can use.
 
